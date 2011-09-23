@@ -4,17 +4,20 @@ Modipulate allows manipulation of games through mod music; and the other way aro
 
 ### Current features
 * Play MOD music and similar formats (via a modified libmodplug)
-* Turn individual channels on/off
+* Turn individual channels on/off (incomplete)
 * Get callbacks on pattern and note changes
 * Can be loaded and used from [LÖVE](http://love2d.org/)
 * Very simple demo (must be run from command line)
 
 ### Near-term goals
 * Use internal cache to speed up callbacks
-* Callback for every beat
+* Per-beat callback
 * Set/get tempo offset
+* Make channels mute when disabled
+* Use module system in Love 0.8
 
 ### Long-term goals
+* Allow multiple mods to be played/mixed
 * Add many more functions/callbacks
 * Develop a stable C interface and provide a Lua wrapper for use with LÖVE
 
