@@ -17,3 +17,7 @@ Modipulate allows manipulation of games through mod music; and the other way aro
 ### Long-term goals
 * Add many more functions/callbacks
 * Develop a stable C interface and provide a Lua wrapper for use with LÖVE
+
+### License
+Modipulate is licensed as LGPL 3 or better.
+LibModPlug (hacks included!) is the public domain.
