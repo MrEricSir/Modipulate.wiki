@@ -11,9 +11,9 @@ Modipulate allows manipulation of games through mod music; and the other way aro
 
 ### Near-term goals
 * Per-beat callback
-* Set/get tempo offset
+* Set/get tempo offset and tempo override
 * Make channels mute when disabled
-* Use module system in Love 0.8
+* Test with LÖVE sound/audio
 
 ### Long-term goals
 * Allow multiple mods to be played/mixed
