@@ -10,7 +10,6 @@ Modipulate allows manipulation of games through mod music; and the other way aro
 * Very simple demo (must be run from command line)
 
 ### Near-term goals
-* Use internal cache to speed up callbacks
 * Per-beat callback
 * Set/get tempo offset
 * Make channels mute when disabled
