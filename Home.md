@@ -18,9 +18,11 @@ Here's where we are at now.
 
 ### Current features
 * Play MOD music and similar formats (via a modified libmodplug)
-* Turn individual channels on/off (incomplete)
+* Get various info about the song
+* Mute individual channels
 * Get callbacks on pattern, beat, and note events
 * Can be loaded and used from [LÖVE](http://love2d.org/)
+* Native code (C++) with Lua interface
 * Very simple demo (must be run from command line)
 
 ### Near-term goals
