@@ -20,13 +20,13 @@ Here's where we are at now.
 * Play MOD music and similar formats (via a modified libmodplug)
 * Get various info about the song
 * Mute individual channels
+* Change volume
 * Get callbacks on pattern, beat, and note events
 * Can be loaded and used from [LÖVE](http://love2d.org/)
 * Native code (C++) with Lua interface
 * Very simple demo (must be run from command line)
 
 ### Near-term goals
-* Change volume
 * Set/get tempo offset and tempo override
 * Test with LÖVE sound/audio
 
