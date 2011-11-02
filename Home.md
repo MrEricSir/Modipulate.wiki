@@ -5,7 +5,7 @@
 Modipulate is a library to help software developers modipulate music with code. Intended for aural administration only. Product is free; results guaranteed or triple your money back.
 
 ## Should I use it?
-This library is unstable. So far, it's only known to compile on Ubuntu Natty using the [CodeLite IDE](http://www.codelite.org/).
+This library is unstable. So far, it's only known to compile on Ubuntu Natty using Waf (or the [CodeLite IDE](http://www.codelite.org/).)
 
 ## License
 Modipulate is licensed as LGPL 3 or newer. 
@@ -23,12 +23,12 @@ Here's where we are at now.
 * Change volume
 * Get callbacks on pattern, beat, and note events
 * Can be loaded and used from [LÖVE](http://love2d.org/)
+* Works with existing LÖVE sound and audio libraries
 * Native code (C++) with Lua interface
-* Very simple demo (must be run from command line)
+* Several demos
 
 ### Near-term goals
 * Set/get tempo offset and tempo override
-* Test with LÖVE sound/audio
 
 ### Long-term goals
 * Allow multiple mods to be played/mixed
