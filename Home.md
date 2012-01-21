@@ -18,6 +18,7 @@ Here's where we are at now.
 
 ### Current features
 * Play MOD music and similar formats (via a modified libmodplug)
+* Audio output using PortAudio for minimum latency
 * Get various info about the song
 * Mute individual channels
 * Change volume
