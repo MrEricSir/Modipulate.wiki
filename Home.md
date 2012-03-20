@@ -17,19 +17,14 @@ Modipulate includes a copy of libmodplug, which is public domain. Modifications 
 Here's where we are at now.
 
 ### Current features
-* Play MOD music and similar formats (via a modified libmodplug)
+* Play MOD, IT, and similar music formats (via a modified libmodplug)
 * Audio output using PortAudio for minimum latency
-* Get various info about the song
-* Mute individual channels
-* Callbacks on pattern, note, and row events
-* Send effect commands, set filters to ignore effect commands
-* C-based API and Lua-based API
-* Can be loaded and used from [LÖVE](http://love2d.org/)
-* Works with existing LÖVE sound and audio libraries
-* Native code (C++)
-* Several demos
+* Per-channel effects
+* Get callbacks on pattern, note, and row events
+* Two APIs: C/C++ and Lua
+* Includes cool demos using the [LÖVE](http://love2d.org/) game engine
 
 ### Future goals
-* Allow multiple mods to be played/mixed
+* Allow multiple mods to be played and mixed
 * Real-time music data manipulation
 * Windows and Mac support
