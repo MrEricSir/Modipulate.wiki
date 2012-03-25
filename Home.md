@@ -11,6 +11,8 @@ This library is unstable. So far, it's only known to compile on Ubuntu using Waf
 
 First, grab a snapshot of the code with git:
 
+     git clone git://github.com/MrEricSir/Modipulate
+
 To build the library, see [[Building Modipulate]].
 
 Documentation of the C API is [here](http://mrericsir.github.com/Modipulate/doc/c/).
