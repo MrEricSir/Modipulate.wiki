@@ -32,6 +32,8 @@ Run Waf to configure and build:
     ./waf configure
     ./waf
 
+If you'd like to hack on the code, a project file for [CodeLite](http://www.codelite.org) is included.
+
 ## OS X
 
 **TODO**
