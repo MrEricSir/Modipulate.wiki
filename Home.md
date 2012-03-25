@@ -7,6 +7,14 @@ Modipulate is a library to help software developers modipulate music with code. 
 ## Should I use it?
 This library is unstable. So far, it's only known to compile on Ubuntu using Waf (or the [CodeLite IDE](http://www.codelite.org/).)
 
+## How do I use it?
+
+First, grab a snapshot of the code with git:
+
+To build the library, see [[Building Modipulate]].
+
+Documentation of the C API is [here](http://mrericsir.github.com/Modipulate/doc/c/).
+
 ## License
 Modipulate is licensed as LGPL 3 or newer. 
 Modipulate includes a copy of libmodplug, which is public domain. Modifications to libmodplug by and for this project are also licensed under the public domain.
