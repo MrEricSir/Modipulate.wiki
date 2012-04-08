@@ -5,7 +5,7 @@
 Modipulate is a library to help software developers modipulate music with code. Intended for aural administration only. Product is free; results guaranteed or triple your money back.
 
 ## Should I use it?
-This library is unstable. So far, it's only known to compile on Ubuntu using Waf (or the [CodeLite IDE](http://www.codelite.org/).)
+This library is unstable. So far, it's only known to compile on Windows and Ubuntu.
 
 ## How do I use it?
 
