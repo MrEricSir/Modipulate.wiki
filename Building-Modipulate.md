@@ -6,38 +6,40 @@ Modipulate is built with CMake.  If you're familiar with the CMake build process
 
 ## Windows
 
-* We build Modipulate and associated libraries with Visual Studio 2010, but older/newer versions will work as well.
-If you don't have Visual Studio, download the free [Visual Studio Express 2010](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-cpp-express)
+We build Modipulate and associated libraries with Visual Studio 2010, but older/newer versions will work as well.  If you don't have Visual Studio, download the free [Visual Studio Express 2010](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-cpp-express)
 
-* Before building PortAudio, download and install the [DirectX SDK](http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=3021d52b-514e-41d3-ad02-438a3ba730ba)
+Before building PortAudio, download and install the [DirectX SDK](http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=3021d52b-514e-41d3-ad02-438a3ba730ba)
 
-* Download [the PortAudio sources.](http://www.portaudio.com/download.html)  The easiest way to build PortAudio is with [CMake and VisualStudio.](http://portaudio.com/docs/v19-doxydocs/compile_cmake.html)  You'll also be using CMake to build Modipulate.
+Download [the PortAudio sources.](http://www.portaudio.com/download.html)  The easiest way to build PortAudio is with [CMake and VisualStudio.](http://portaudio.com/docs/v19-doxydocs/compile_cmake.html)  You'll also be using CMake to build Modipulate.
 
-* Optional: Install the Lua SDK (or build Lua from source.)
+Optional: Install the Lua SDK (or build Lua from source.)
 
-* Generate the project files with CMake.  There's a really nice [CMake GUI for Windows.](http://www.cmake.org/cmake/help/runningcmake.html)  Just set the source folder, create a build folder somewhere, and click configure.  You may need to setup the paths for Lua, PortAudio, and other libraries on your system if CMake couldn't find them.  
+Generate the project files with CMake.  There's a really nice [CMake GUI for Windows.](http://www.cmake.org/cmake/help/runningcmake.html)  Just set the source folder, create a build folder somewhere, and click configure.  You may need to setup the paths for Lua, PortAudio, and other libraries on your system if CMake couldn't find them.  
 
-* Once everything is set in the CMake GUI, click "Generate" and you'll get a set of files for Visual Studio.  From there it should be as simple as opening modipulate.sln in Visual C++ and building the entire solution.
+Once everything is set in the CMake GUI, click "Generate" and you'll get a set of files for Visual Studio n your build folder.  From there it should be as simple as opening modipulate.sln in Visual C++ and clicking build.
 
 ## Ubuntu
 
 The following has been tested on Ubuntu Oneiric.
 
-* Install the required packages:
+Install the required packages:
+
     sudo apt-get install cmake libportaudio2 portaudio19-dev
 
-* Install optional packages:
+Install optional packages:
+
     sudo apt-get install liblua5.1-0 liblua5.1-0-dev
 
-* Run CMake to configure.  You probably want to do this in a build subfolder, so
+Run CMake to configure.  You probably want to do this in a build subfolder, so
 the command will be something like this:
+
     mkdir build
     cd build
     cmake ..
 
-* CMake will generate a Makefile.  Just run make and it should build.
+CMake will generate a Makefile.  Just run make and it should build.
 
-* If you'd like to hack on the code, note that CMake can generate a Code::Blocks or Eclipse CDT project with the -G option.
+If you'd like to hack on the code, note that CMake can generate a Code::Blocks or Eclipse CDT project with the -G option.
 
 ## OS X
 
