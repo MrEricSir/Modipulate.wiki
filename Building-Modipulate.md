@@ -30,8 +30,7 @@ Install optional packages:
 
     sudo apt-get install liblua5.1-0 liblua5.1-0-dev
 
-Run CMake to configure.  You probably want to do this in a build subfolder, so
-the command will be something like this:
+Run CMake to configure.  You'll want to do this from a build subfolder, for example:
 
     mkdir build
     cd build
@@ -41,6 +40,18 @@ CMake will generate a Makefile.  Just run make and it should build.
 
 If you'd like to hack on the code, note that CMake can generate a Code::Blocks or Eclipse CDT project with the -G option.
 
-## OS X
+## Mac OS X
 
-**TODO**
+If you don't already have [MacPorts](http://www.macports.org/) you should install that first.  It's the BSD package manager ported to OS X.  You may also want Pallet, which is a GUI front end for MacPorts.
+
+Install the required packages with MacPorts:
+
+    sudo port install lua portaudio cmake
+
+Run CMake to configure.  You'll want to do this from a build subfolder, for example:
+
+    mkdir build
+    cd build
+    cmake ..
+
+CMake will generate a Makefile.  Just run make and it should build.
