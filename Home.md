@@ -37,4 +37,4 @@ Here's where we are at now.
 ### Future goals
 * Allow multiple mods to be played and mixed
 * Real-time music data manipulation
-* Mac support
+* Wrappers for other languages (Python, Java, etc.)
