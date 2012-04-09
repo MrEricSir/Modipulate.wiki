@@ -8,6 +8,8 @@ Modipulate is built with CMake.  If you're familiar with the CMake build process
 
 We build Modipulate and associated libraries with Visual Studio 2010, but older/newer versions will work as well.  If you don't have Visual Studio, download the free [Visual Studio Express 2010](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-cpp-express)
 
+Note: It should be possible to build with Cygwin or MinGW.  We have not tested this configuration.
+
 Before building PortAudio, download and install the [DirectX SDK](http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=3021d52b-514e-41d3-ad02-438a3ba730ba)
 
 Download [the PortAudio sources.](http://www.portaudio.com/download.html)  The easiest way to build PortAudio is with [CMake and VisualStudio.](http://portaudio.com/docs/v19-doxydocs/compile_cmake.html)  You'll also be using CMake to build Modipulate.
@@ -55,3 +57,5 @@ Run CMake to configure.  You'll want to do this from a build subfolder, for exam
     cmake ..
 
 CMake will generate a Makefile.  Just run make and it should build.
+
+XCode projects can be generated from CMake as well.  We haven't tested this, but it should work.
