@@ -1,5 +1,3 @@
-# Building Modipulate
-
 Once you've grabbed the source code, this page explains how to build it.
 
 Modipulate is built with CMake.  If you're familiar with the CMake build process this won't be very exciting for you.
