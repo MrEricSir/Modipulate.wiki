@@ -1,5 +1,3 @@
-# Modipulate home page
-
 ## What is all this?
 
 Modipulate is a library to help software developers modipulate music with code. Intended for aural administration only. Product is free; results guaranteed or triple your money back.
@@ -30,11 +28,15 @@ Here's where we are at now.
 * Play MOD, IT, and similar music formats (via a modified libmodplug)
 * Audio output using PortAudio for minimum latency
 * Per-channel effects
-* Get callbacks on pattern, note, and row events
+* Callbacks for pattern, note, and row events
 * Two APIs: C/C++ and Lua
 * Includes cool demos using the [LÖVE](http://love2d.org/) game engine
 
+### In progress
+* Open Sound Control (OSC) interface
+* Switch from libmodplug to libopenmpt
+
 ### Future goals
-* Allow multiple mods to be played and mixed
+* Allow multiple mods to be played
 * Real-time music data manipulation
 * Wrappers for other languages (Python, Java, etc.)
