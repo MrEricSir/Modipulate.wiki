@@ -18,7 +18,13 @@ Optional: Install the Lua SDK (or build Lua from source.)
 
 Generate the project files with CMake.  There's a really nice [CMake GUI for Windows.](http://www.cmake.org/cmake/help/runningcmake.html)  Just set the source folder, create a build folder somewhere, and click configure.  You may need to setup the paths for Lua, PortAudio, and other libraries on your system if CMake couldn't find them.  
 
-Once everything is set in the CMake GUI, click "Generate" and you'll get a set of files for Visual Studio n your build folder.  From there it should be as simple as opening modipulate.sln in Visual C++ and clicking build.
+Here's an example build configuration in the CMake GUI:
+
+![CMake build configuration for Windows](http://i.imgur.com/ojgFCvn.png)
+
+Once everything is set in the CMake GUI, click "Generate" and you'll get a set of files for Visual Studio n your build folder.  From there it's as simple as opening modipulate.sln in Visual C++ and clicking build.
+
+
 
 ## Ubuntu
 
@@ -58,4 +64,4 @@ Run CMake to configure.  You'll want to do this from a build subfolder, for exam
 
 CMake will generate a Makefile.  Just run make and it should build.
 
-XCode projects can be generated from CMake as well.  We haven't tested this, but it should work.
+XCode projects can be generated from CMake as well.  We haven't tested this, but it Should Work (TM).
