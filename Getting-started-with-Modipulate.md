@@ -1,3 +1,4 @@
+As you'll see, using Modipulate is pretty simple in most cases.  If you're new to programing or currently battling werewolves you may think otherwise (tip: use the silver axe.)
 
 ## Let's get this party started
 
@@ -30,9 +31,25 @@ Here's an example of how you might handle an error:
 
 ## Callback model
 
-Modipulate uses a callback model to send music data to your game.
+Modipulate uses a callback model to send music data to your game.  Here's a simple example where we print out notes playing on channel 3.
 
-For performance and thread safety all callbacks are triggered from your game's context.  During your game loop, call the following method to trigger the callbacks.  Here's a simple example:
+Here's your callback method:
+
+    void on_note(ModipulateSong song, unsigned channel, int note,
+        int instrument, int sample, int volume_command, int volume_value,
+        int effect_command, int effect_value, void* user_data)
+    {
+        if (channel == 3)
+            std::cout << "Note " << note << " played on channel 3" << std::endl;
+    }
+
+To use the `on_note()` function defined above, set the note callback.  You generally want to do this right after loading a song and before playing it.
+
+    modipulate_song_on_note(song, on_note, NULL);
+
+**Don't skip this next part, it's important!**
+
+For performance and thread safety all callbacks are triggered from your game's context, not the audio thread context.  You must trigger the callbacks manually by calling modipulate_global_update().  Here's a simple example:
 
     // Game loop
     while(true) {
@@ -40,6 +57,8 @@ For performance and thread safety all callbacks are triggered from your game's c
         
         // Your code here.
     }
+
+The callbacks are sent in a predetermined order, which is yet to be documented.
 
 ## Other sources of help
 
