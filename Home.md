@@ -3,7 +3,12 @@
 Modipulate is a library to help software developers modipulate music with code. Intended for aural administration only. Product is free; results guaranteed or triple your money back.
 
 ## Should I use it?
-This library is unstable. So far, it's only known to compile on Windows and Ubuntu.
+
+Let's say you're making a game or some other interactive piece that has music.  As the experience gets more intense, you want to turn up the tempo of the music and song add some extra beats.  You also want to know when these music events happen so you can trigger game events or exciting eye candy in response to the rhythm.
+
+If that sounds like you, try Modipulate today!
+
+Note: The API is not currently stable, and hasn't been tested much.  Some hacking may be required.
 
 ## How do I use it?
 
