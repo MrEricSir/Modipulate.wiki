@@ -16,9 +16,11 @@ First, grab a snapshot of the code with git:
 
     git clone git://github.com/MrEricSir/Modipulate
 
-To build the library, see [[Building Modipulate]].
+If it's your first time at Modipulate Club, you'll want to read the following documentation:
 
-Documentation of the C API is [here](http://mrericsir.github.com/Modipulate/doc/c/).
+* [[Building Modipulate]]
+* [[Getting started with Modipulate]]
+* [C API generated documentation](http://mrericsir.github.com/Modipulate/doc/c/).
 
 ## License
 Modipulate is licensed as LGPL 3 or newer. 
