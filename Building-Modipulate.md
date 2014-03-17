@@ -12,9 +12,11 @@ Before building PortAudio, download and install the [DirectX SDK](http://www.mic
 
 Download [the PortAudio sources.](http://www.portaudio.com/download.html)  The easiest way to build PortAudio is with [CMake and VisualStudio.](http://portaudio.com/docs/v19-doxydocs/compile_cmake.html)  You'll also be using CMake to build Modipulate.
 
-Optional: Install the Lua SDK (or build Lua from source.)
+Optional: Install the <a href="http://code.google.com/p/luaforwindows/">Lua SDK for Windows</a> (or build Lua from source.)  In order for the build script to detect Lua on your system, set the following environment variables:
+* `LUA_INCLUDE_DIR` should be something like "C:\Program Files (x86)\Lua\5.1\include"
+* `LUA_LIBRARIES` should be something like "C:\Program Files (x86)\Lua\5.1\lib"
 
-Generate the project files with CMake.  There's a really nice [CMake GUI for Windows.](http://www.cmake.org/cmake/help/runningcmake.html)  Just set the source folder, create a build folder somewhere, and click configure.  You may need to setup the paths for Lua, PortAudio, and other libraries on your system if CMake couldn't find them.  
+Generate the project files with CMake.  There's a really nice [CMake GUI for Windows.](http://www.cmake.org/cmake/help/runningcmake.html)  Just set the source folder, create a build folder somewhere, and click configure.  You may need to setup the paths for Lua, PortAudio, and other libraries on your system if CMake couldn't find them.  The "build" folder is where the Visual Studio .sln file will appear.
 
 Here's an example build configuration in the CMake GUI:
 
@@ -48,7 +50,7 @@ If you'd like to hack on the code, note that CMake can generate a Code::Blocks o
 
 ## Mac OS X
 
-If you don't already have [MacPorts](http://www.macports.org/) you should install that first.  It's the BSD package manager ported to OS X.  You may also want Pallet, which is a GUI front end for MacPorts.
+If you don't already have [MacPorts](http://www.macports.org/) you should install that first.  It's the BSD package manager ported to OS X.
 
 Install the required packages with MacPorts:
 
