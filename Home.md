@@ -23,8 +23,8 @@ If it's your first time at Modipulate Club, you'll want to read the following do
 * [C API generated documentation](http://mrericsir.github.com/Modipulate/doc/c/).
 
 ## License
-Modipulate is licensed as LGPL 3 or newer. 
-Modipulate includes a copy of libmodplug, which is public domain. Modifications to libmodplug by and for this project are also licensed under the public domain.
+Modipulate is released under a BSD license.
+Modipulate includes a forked copy of libopenmpt, which is also available under a BSD license.
 
 
 ## Features
@@ -32,7 +32,7 @@ Modipulate includes a copy of libmodplug, which is public domain. Modifications 
 Here's where we are at now.
 
 ### Current features
-* Play MOD, IT, and similar music formats (via a modified libmodplug)
+* Play MOD, IT, and similar music formats (via a modified libopenmpt)
 * Audio output using PortAudio for minimum latency
 * Per-channel effects
 * Callbacks for pattern, note, and row events
@@ -41,9 +41,8 @@ Here's where we are at now.
 
 ### In progress
 * Open Sound Control (OSC) interface
-* Switch from libmodplug to libopenmpt
+* Ability to play multiple songs at once
 
 ### Future goals
-* Allow multiple mods to be played
 * Real-time music data manipulation
 * Wrappers for other languages (Python, Java, etc.)
