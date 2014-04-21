@@ -34,6 +34,7 @@ Here's where we are at now.
 ### Current features
 * Play MOD, IT, and similar music formats (via a modified libopenmpt)
 * Audio output using PortAudio for minimum latency
+* Ability to play multiple songs at once
 * Per-channel effects
 * Callbacks for pattern, note, and row events
 * Two APIs: C/C++ and Lua
@@ -41,7 +42,6 @@ Here's where we are at now.
 
 ### In progress
 * Open Sound Control (OSC) interface
-* Ability to play multiple songs at once
 
 ### Future goals
 * Real-time music data manipulation
