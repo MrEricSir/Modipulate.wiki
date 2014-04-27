@@ -6,17 +6,21 @@ Modipulate is built with CMake.  If you're familiar with the CMake build process
 
 We build Modipulate and associated libraries with Visual Studio 2010, but older/newer versions will work as well.  If you don't have Visual Studio, download the free [Visual Studio Express 2010](http://www.microsoft.com/visualstudio/en-us/products/2010-editions/visual-cpp-express)
 
-Note: It should be possible to build with Cygwin or MinGW.  We have not tested this configuration.
+Install the [CMake GUI for Windows.](http://www.cmake.org/cmake/help/runningcmake.html)  
 
-Before building PortAudio, download and install the [DirectX SDK](http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=3021d52b-514e-41d3-ad02-438a3ba730ba)
+(Note: It should be possible to build with Cygwin or MinGW.  We have not tested this configuration.)
 
-Download [the PortAudio sources.](http://www.portaudio.com/download.html)  The easiest way to build PortAudio is with [CMake and VisualStudio.](http://portaudio.com/docs/v19-doxydocs/compile_cmake.html)  You'll also be using CMake to build Modipulate.
+Download and install the [DirectX SDK](http://www.microsoft.com/downloads/details.aspx?displaylang=en&FamilyID=3021d52b-514e-41d3-ad02-438a3ba730ba)
 
-Optional: Install the <a href="http://code.google.com/p/luaforwindows/">Lua SDK for Windows</a> (or build Lua from source.)  In order for the build script to detect Lua on your system, set the following environment variables:
-* `LUA_INCLUDE_DIR` should be something like "C:\Program Files (x86)\Lua\5.1\include"
-* `LUA_LIBRARIES` should be something like "C:\Program Files (x86)\Lua\5.1\lib"
+Download [the PortAudio sources.](http://www.portaudio.com/download.html)  The easiest way to build PortAudio is with [CMake and VisualStudio.](http://portaudio.com/docs/v19-doxydocs/compile_cmake.html)
 
-Generate the project files with CMake.  There's a really nice [CMake GUI for Windows.](http://www.cmake.org/cmake/help/runningcmake.html)  Just set the source folder, create a build folder somewhere, and click configure.  You may need to setup the paths for Lua, PortAudio, and other libraries on your system if CMake couldn't find them.  The "build" folder is where the Visual Studio .sln file will appear.
+Optional: 
+* Build the <a href="https://bitbucket.org/rude/megasource">LOVE Megasource</a> dependencies. Follow the directions carefully to build both LOVE and Lua.
+* If you'd rather not build LOVE but would like Lua support, install the <a href="http://code.google.com/p/luaforwindows/">Lua SDK for Windows</a> (or build Lua from source.)  In order for the build script to detect Lua on your system, set the following environment variables:
+ 1. `LUA_INCLUDE_DIR` should be something like "C:\Program Files (x86)\Lua\5.1\include"
+ 1. `LUA_LIBRARIES` should be something like "C:\Program Files (x86)\Lua\5.1\lib"
+
+Generate the project files with CMake.  In the CMake GUI set the source folder, create a build folder somewhere, and click configure.  You may need to setup the paths for Lua, PortAudio, and other libraries on your system if CMake couldn't find them.  The "build" folder is where the Visual Studio .sln file will appear.
 
 Here's an example build configuration in the CMake GUI:
 
