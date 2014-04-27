@@ -4,7 +4,7 @@ Modipulate is a library to help software developers modipulate music with code. 
 
 ## Should I use it?
 
-Let's say you're making a game or some other interactive piece that has music.  As the experience gets more intense, you want to turn up the tempo of the music and song add some extra beats.  You also want to know when these music events happen so you can trigger game events or exciting eye candy in response to the rhythm.
+Let's say you're making a game or some other interactive piece with a soundtrack.  As the experience gets more intense, you want to turn up the tempo of the music and song add some extra beats.  You also want to know when these music events happen so you can trigger game events or exciting eye candy in response to the rhythm.
 
 If that sounds like you, try Modipulate today!
 
@@ -26,6 +26,8 @@ If it's your first time at Modipulate Club, you'll want to read the following do
 Modipulate is released under a BSD license.
 Modipulate includes a forked copy of libopenmpt, which is also available under a BSD license.
 
+Modipulate-OSC includes a copy of OSCPack, which is available under an MIT license.
+
 
 ## Features
 
@@ -38,10 +40,11 @@ Here's where we are at now.
 * Per-channel effects
 * Callbacks for pattern, note, and row events
 * Two APIs: C/C++ and Lua
-* Includes cool demos using the [LÖVE](http://love2d.org/) game engine
+* Includes cool demos using the [LÖVE](http://love2d.org/) 0.9 game engine
 
 ### In progress
 * Open Sound Control (OSC) interface
+* Triggering of quantized note events
 
 ### Future goals
 * Real-time music data manipulation
