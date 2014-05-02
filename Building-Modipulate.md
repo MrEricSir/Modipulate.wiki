@@ -54,11 +54,13 @@ If you'd like to hack on the code, note that CMake can generate a Code::Blocks o
 
 ## Mac OS X
 
-If you don't already have [MacPorts](http://www.macports.org/) you should install that first.  It's the BSD package manager ported to OS X.
+If you don't already have [Homebrew](http://brew.sh/) you should install that first.  It's a simple package manager for OS X.
 
-Install the required packages with MacPorts:
+After installing Homebrew, you MUST exit and restart the terminal app.
 
-    sudo port install lua portaudio cmake
+Install the required packages with Homebrew:
+
+    brew install cmake portaudio lua
 
 Run CMake to configure.  You'll want to do this from a build subfolder, for example:
 
@@ -67,5 +69,7 @@ Run CMake to configure.  You'll want to do this from a build subfolder, for exam
     cmake ..
 
 CMake will generate a Makefile.  Just run make and it should build.
+
+(TODO: How to build & install LOVE with Homebrew)
 
 XCode projects can be generated from CMake as well.  We haven't tested this, but it Should Work (TM).
