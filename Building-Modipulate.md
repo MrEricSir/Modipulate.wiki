@@ -30,9 +30,43 @@ Once everything is set in the CMake GUI, click "Generate" and you'll get a set o
 
 
 
+## Mac OS X
+
+If you don't already have [Homebrew](http://brew.sh/) you should install that first.  It's a simple package manager for OS X.
+
+After installing Homebrew, you MUST exit and restart the terminal app.
+
+Install the required packages with Homebrew:
+
+    brew install cmake portaudio
+
+For the optional Lua support you have two options:
+
+1. Install Lua with Homebrew: `brew install lua`
+
+2. Build and install LOVE.  First install the pre-built dependency frameworks (including Lua) [as described here.](http://love2d.org/wiki/Building_L%C3%96VE)  Then grab [the LOVE source code](https://bitbucket.org/rude/love), build it in Xcode, and install the resulting app bundle by copying it to your Applications folder.
+
+
+Run CMake to configure Modipulate.  You'll want to do this from a build subfolder, for example:
+
+    mkdir build
+    cd build
+    cmake ..
+
+CMake will generate a Makefile.  Just run make and it should build.
+
+XCode projects can be generated from CMake as well.  We haven't tested this, but it Should Work (TM).
+
+To run the optional LOVE demos, copy libmodipulatelua.dylib to the demo folder.  Run the LOVE binary directly from the bundle like this:
+
+    $ /Applications/love.app/Contents/MacOS/love .
+
+
+
+
 ## Ubuntu
 
-The following has been tested on Ubuntu Oneiric.
+The following was last tested on Ubuntu Oneiric and may be out of date.
 
 Install the required packages:
 
@@ -51,25 +85,3 @@ Run CMake to configure.  You'll want to do this from a build subfolder, for exam
 CMake will generate a Makefile.  Just run make and it should build.
 
 If you'd like to hack on the code, note that CMake can generate a Code::Blocks or Eclipse CDT project with the -G option.
-
-## Mac OS X
-
-If you don't already have [Homebrew](http://brew.sh/) you should install that first.  It's a simple package manager for OS X.
-
-After installing Homebrew, you MUST exit and restart the terminal app.
-
-Install the required packages with Homebrew:
-
-    brew install cmake portaudio lua
-
-Run CMake to configure.  You'll want to do this from a build subfolder, for example:
-
-    mkdir build
-    cd build
-    cmake ..
-
-CMake will generate a Makefile.  Just run make and it should build.
-
-(TODO: How to build & install LOVE with Homebrew)
-
-XCode projects can be generated from CMake as well.  We haven't tested this, but it Should Work (TM).
