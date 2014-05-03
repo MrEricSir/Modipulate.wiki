@@ -55,7 +55,7 @@ Run CMake to configure Modipulate.  You'll want to do this from a build subfolde
 
 CMake will generate a Makefile.  Just run make and it should build.
 
-XCode projects can be generated from CMake as well.  We haven't tested this, but it Should Work (TM).
+Xcode projects can be generated from CMake as well.  We haven't tested this, but it Should Work (TM).
 
 To run the optional LOVE demos, copy libmodipulatelua.dylib to the demo folder.  Run the LOVE binary directly from the bundle like this:
 
