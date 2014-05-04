@@ -26,7 +26,7 @@ If it's your first time at Modipulate Club, you'll want to read the following do
 Modipulate is released under a BSD license.
 Modipulate includes a forked copy of libopenmpt, which is also available under a BSD license.
 
-Modipulate-OSC includes a copy of OSCPack, which is available under an MIT license.
+Modipulate-OSC includes a copy of oscpkt, which is available under a zlib license.
 
 
 ## Features
