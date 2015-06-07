@@ -38,7 +38,7 @@ After installing Homebrew, you MUST exit and restart the terminal app.
 
 Install the required packages with Homebrew:
 
-    brew install cmake portaudio
+    brew install cmake portaudio libvorbis
 
 For the optional Lua support you have two options:
 
